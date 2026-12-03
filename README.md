@@ -13,7 +13,7 @@
 
 <sub>━━━━━━━━━━━━━━ &nbsp; ◆ &nbsp; ━━━━━━━━━━━━━━</sub>
 
-<br/><br/>
+<br/>
 
 Building scalable, maintainable, production-ready applications.
 
@@ -57,34 +57,83 @@ Building scalable, maintainable, production-ready applications.
 
 ---
 
+
+<br/>
+
+<div align="center">
+
+<sub>0 1 &nbsp; / &nbsp; S E L E C T E D &nbsp; W O R K</sub>
+
 ## Featured projects
+
+*From concept to architecture. From code to impact.*
+
+<sub>━━━━━━━━━━━━━━ &nbsp; ◆ &nbsp; ━━━━━━━━━━━━━━</sub>
+
+</div>
+
+<br/>
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/01-C8B28C?style=for-the-badge" alt="01"/>
+      <br/><br/>
       <sub>SAAS · ERP</sub>
-      <h3><a href="https://app.castevo.com/">Castevo App →</a></h3>
-      <p>Multi-tenant ERP SaaS platform.</p>
+      <h3>Castevo App</h3>
+      <p>A multi-tenant ERP SaaS platform.</p>
+      <img src="https://img.shields.io/badge/PRODUCT_ENGINEERING-25221D?style=flat-square"/>
+      <br/><br/>
+      <a href="https://app.castevo.com/">Explore project ↗</a>
+      <br/><br/>
     </td>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/02-C8B28C?style=for-the-badge" alt="02"/>
+      <br/><br/>
       <sub>BACKEND · MICROSERVICES</sub>
-      <h3><a href="https://notifications.bemytech.io/">Notiva MS →</a></h3>
-      <p>Notification microservice using Redis queues, workers, and asynchronous processing.</p>
+      <h3>Notiva MS</h3>
+      <p>Notification microservice powered by Redis queues, workers, and asynchronous processing.</p>
+      <img src="https://img.shields.io/badge/SYSTEM_ARCHITECTURE-25221D?style=flat-square"/>
+      <br/><br/>
+      <a href="https://notifications.bemytech.io/">Explore project ↗</a>
+      <br/><br/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>MOBILE · HABITS &amp; ROUTINES</sub>
-      <h3><a href="https://github.com/mdch2/daily-tracker">Daily Tracker →</a></h3>
-      <p>Mobile app in development for tracking daily habits and organizing routines, built with React Native, Expo, and Supabase.</p>
+      <img src="https://img.shields.io/badge/03-C8B28C?style=for-the-badge" alt="03"/>
+      <br/><br/>
+      <sub>MOBILE · LIFESTYLE</sub>
+      <h3>Daily Tracker</h3>
+      <p>A mobile experience for tracking habits and organizing daily routines, built with React Native, Expo, and Supabase.</p>
+      <img src="https://img.shields.io/badge/IN_DEVELOPMENT-25221D?style=flat-square"/>
+      <br/><br/>
+      <a href="https://github.com/mdch2/daily-tracker">Explore project ↗</a>
+      <br/><br/>
     </td>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/04-C8B28C?style=for-the-badge" alt="04"/>
+      <br/><br/>
       <sub>COMPANY · CO-FOUNDER</sub>
-      <h3><a href="https://bemytech.io/">BeMyTech →</a></h3>
-      <p>Co-founder of BeMyTech, a technology company focused on software development and digital solutions.</p>
+      <h3>BeMyTech</h3>
+      <p>A technology company focused on software development and digital solutions.</p>
+      <img src="https://img.shields.io/badge/ENTREPRENEURSHIP-25221D?style=flat-square"/>
+      <br/><br/>
+      <a href="https://bemytech.io/">Explore company ↗</a>
+      <br/><br/>
     </td>
   </tr>
 </table>
+
+<br/>
+
+<div align="center">
+
+<sub>✦ &nbsp; T H O U G H T F U L L Y &nbsp; B U I L T &nbsp; ✦</sub>
+
+</div>
+
+<br/>
 
 ## About me
 
