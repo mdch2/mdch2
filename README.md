@@ -1,20 +1,57 @@
+
 <div align="center">
 
-# Maryuri Horta
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:25221D,100:0D1117&height=8" width="100%"/>
 
-### Full Stack Software Engineer
+<br/>
 
-4+ years building scalable, maintainable, production-ready applications.
+<sub>✦ &nbsp; E N G I N E E R I N G &nbsp; · &nbsp; D E S I G N &nbsp; ✦</sub>
 
-**Web applications · Backend systems · Mobile experiences**
+<h1>Maryuri Horta</h1>
 
-Co-founder at [BeMyTech](https://bemytech.io/)
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=3500&pause=1500&color=C8B28C&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Full+Stack+Software+Engineer;Building+with+purpose.;Engineering+digital+experiences." alt="Typing SVG"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maryuri-castellanos-horta-265058211)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mdch0092@gmail.com)
-[![Work GitHub](https://img.shields.io/badge/GitHub-Work_Profile-181717?logo=github&logoColor=white)](https://github.com/maryurihorta)
+<sub>━━━━━━━━━━━━━━ &nbsp; ◆ &nbsp; ━━━━━━━━━━━━━━</sub>
 
-[Featured projects](#featured-projects) · [About me](#about-me) · [Tech stack](#-tech-stack)
+<br/><br/>
+
+Building scalable, maintainable, production-ready applications.
+
+**4+ years of software engineering**
+
+<br/>
+
+![Web](https://img.shields.io/badge/WEB_APPLICATIONS-161B22?style=for-the-badge&logoColor=C8B28C)
+![Backend](https://img.shields.io/badge/BACKEND_SYSTEMS-161B22?style=for-the-badge&logoColor=C8B28C)
+![Mobile](https://img.shields.io/badge/MOBILE_EXPERIENCES-161B22?style=for-the-badge&logoColor=C8B28C)
+
+<br/>
+
+<sub>C O - F O U N D E R &nbsp; A T</sub>
+
+### [✦ BeMyTech](https://bemytech.io/)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-C8B28C?style=for-the-badge&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/maryuri-castellanos-horta-265058211)
+[![Email](https://img.shields.io/badge/EMAIL-C8B28C?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:mdch0092@gmail.com)
+[![GitHub](https://img.shields.io/badge/WORK_PROFILE-C8B28C?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/maryurihorta)
+
+<br/>
+
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+
+<sub>
+<a href="#featured-projects">01 / Featured projects</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="#about-me">02 / About me</a>
+&nbsp;&nbsp; · &nbsp;&nbsp;
+<a href="#-tech-stack">03 / Tech stack</a>
+</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:25221D,100:0D1117&height=4" width="100%"/>
 
 </div>
 
